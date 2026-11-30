@@ -1,0 +1,2 @@
+{"task":"Fix the failing Python parser test","expected":"debug-python","selected":"debug-python","task_success":true,"skill_loaded":true}
+{"task":"Check whether user input can reach this SQL query","expected":"security-review","selected":"security-review","task_success":true,"skill_loaded":true}
